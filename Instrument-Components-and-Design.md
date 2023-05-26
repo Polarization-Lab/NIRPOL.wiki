@@ -1,6 +1,6 @@
 ## Components
 Following the beam path, the components are as follows:
-### Source 
+Source 
 * Tunable external cavity laser 
 * Integration sphere 
 * Beam splitter  
