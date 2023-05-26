@@ -12,4 +12,5 @@ This wiki is divided into 4 sections:
 3. Calibration
 4. Polarimetric Data Analysis
 
+
 ![UA Logo](https://github.com/Polarization-Lab/NIRPOL/blob/main/wiki/College-of-Optical-Sciences_Scripted_PRIMARY.png)
