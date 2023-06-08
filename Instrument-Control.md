@@ -1,5 +1,5 @@
 ## Program Overview
-# Page Overview
-# Calibration Tab
-# Measurement Tab
-# Manual Controls
+### Page Overview
+### Calibration Tab
+### Measurement Tab
+### Manual Controls
