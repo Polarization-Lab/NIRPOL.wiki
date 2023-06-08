@@ -7,7 +7,7 @@ The Near-Infared Polarimeter (NIRPOL) is an IR Polarimeter designed to take pola
 ## Wiki Overview
 This wiki is divided into 4 sections:
 
-1. Instrument Components and Design
+1. [Instrument Components and Design](https://github.com/Polarization-Lab/NIRPOL/wiki/Instrument-Components-and-Design)  <br/>
 2. Instrument Control
 3. Calibration
 4. Polarimetric Data Analysis
