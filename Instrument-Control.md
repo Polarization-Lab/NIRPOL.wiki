@@ -1,5 +1,7 @@
 ## Program Overview
-### Page Overview
+### Program Layout
+
+To run the software, begin by opening _IR Polarimeter Software for NIRPol_
 ### Calibration Tab
 ### Measurement Tab
 ### Manual Controls
