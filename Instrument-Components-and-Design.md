@@ -1,4 +1,4 @@
-## Desine
+## Design
 The design of the instrument follows that of Muller Matrix polarimeter. Following the beam path, the instrument has the following sections:
 ### Source 
 * Tunable external cavity laser coupled with a multimode fiber-optic cable
