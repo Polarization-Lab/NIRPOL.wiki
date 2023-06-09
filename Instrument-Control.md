@@ -5,5 +5,7 @@ To run the software, begin by opening _IR Polarimeter Software for NIRPol-X.X.vi
 ![Home Page of Software](https://github.com/Polarization-Lab/NIRPOL/blob/main/wiki/Instrument%20Control/Home.PNG)
 With the program running, you are now able to use the rest of the software's functionality! 
 ### Calibration Tab
+
+
 ### Measurement Tab
 ### Manual Controls
